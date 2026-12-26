@@ -17,6 +17,7 @@ export default tseslint.config(
       '.agents/**',
       '.idea/**',
       '.vite/**',
+      'docs/.astro/**',
     ],
   },
   {
